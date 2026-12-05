@@ -100,9 +100,9 @@ This port deploys to Cloudflare Workers through Orunbase; see the repository roo
 To learn more about the technologies used in this project, check out the following resources:
 
 - [Next.js Documentation](https://nextjs.org/docs)
-- [AI SDK](https://sdk.vercel.ai/docs)
+- [AI SDK](https://ai-sdk.dev/docs)
 - [OpenAI](https://openai.com/)
-- [Vercel Postgres powered by Neon](https://vercel.com/docs/storage/vercel-postgres)
+- [Postgres](https://www.postgresql.org/)
 - [Framer Motion](https://www.framer.com/motion/)
 - [ShadcnUI](https://ui.shadcn.com/)
 - [Tailwind CSS](https://tailwindcss.com/docs)
