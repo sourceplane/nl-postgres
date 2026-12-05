@@ -13,7 +13,7 @@ export const ProjectInfo = () => {
           <Link
             target="_blank"
             className="text-primary hover:text-primary/90 underline"
-            href="https://sdk.vercel.ai"
+            href="https://ai-sdk.dev"
           >
             AI SDK
           </Link>{" "}
